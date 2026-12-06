@@ -1,0 +1,16 @@
+
+# Build outputs
+**/bin/
+**/obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Test results
+TestResults/
+
+# Operating system files
+.DS_Store
+Thumbs.db

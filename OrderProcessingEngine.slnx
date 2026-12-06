@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OrderProcessingEngine.Tests/OrderProcessingEngine.Tests.csproj" />
+  <Project Path="OrderProcessingEngine/OrderProcessingEngine.csproj" />
+</Solution>

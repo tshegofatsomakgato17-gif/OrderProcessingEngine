@@ -1,0 +1,30 @@
+{
+  "GeneratedAt": "2026-12-05T23:23:56.6461142+02:00",
+  "OrdersProcessed": 4,
+  "TotalSales": 1309.75,
+  "TopCustomers": [
+    {
+      "CustomerName": "David Smith",
+      "TotalSpent": 700.00
+    },
+    {
+      "CustomerName": "Amina Patel",
+      "TotalSpent": 429.75
+    },
+    {
+      "CustomerName": "Lebo Mokoena",
+      "TotalSpent": 180.00
+    }
+  ],
+  "SalesPerDay": [
+    {
+      "Date": "2026-12-01T00:00:00",
+      "TotalSales": 1001.50
+    },
+    {
+      "Date": "2026-12-02T00:00:00",
+      "TotalSales": 308.25
+    }
+  ],
+  "ProcessingErrors": []
+}

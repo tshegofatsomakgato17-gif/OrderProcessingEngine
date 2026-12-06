@@ -1,0 +1,59 @@
+[
+  {
+    "orderId": "ORD-001",
+    "customerName": "Amina Patel",
+    "customerType": "Premium",
+    "orderDate": "2026-12-01",
+    "items": [
+      {
+        "productName": "Notebook",
+        "quantity": 12,
+        "unitPrice": 25.00
+      },
+      {
+        "productName": "Pen",
+        "quantity": 5,
+        "unitPrice": 10.00
+      }
+    ]
+  },
+  {
+    "orderId": "ORD-002",
+    "customerName": "David Smith",
+    "customerType": "Standard",
+    "orderDate": "2026-12-01",
+    "items": [
+      {
+        "productName": "Backpack",
+        "quantity": 2,
+        "unitPrice": 350.00
+      }
+    ]
+  },
+  {
+    "orderId": "ORD-003",
+    "customerName": "Amina Patel",
+    "customerType": "Premium",
+    "orderDate": "2026-12-02",
+    "items": [
+      {
+        "productName": "Folder",
+        "quantity": 10,
+        "unitPrice": 15.00
+      }
+    ]
+  },
+  {
+    "orderId": "ORD-004",
+    "customerName": "Lebo Mokoena",
+    "customerType": "Standard",
+    "orderDate": "2026-12-02",
+    "items": [
+      {
+        "productName": "Calculator",
+        "quantity": 1,
+        "unitPrice": 180.00
+      }
+    ]
+  }
+]
