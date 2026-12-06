@@ -29,27 +29,34 @@ The application also uses LINQ to analyse sales data, identify top customers, an
 
 ## 4. Project Architecture
 
-The application follows a simple separation-of-concerns approach.
+The application follows a separation-of-concerns approach.
 
 **Models**
+
 Contains the classes used to represent input orders, processed orders, and sales reports.
 
 **Services**
+
 Contains the application's main processing logic:
+
 - `OrderProcessor.cs` validates orders and calculates totals and discounts.
 - `ReportGenerator.cs` generates sales reports using LINQ.
 - `JsonFileService.cs` reads JSON input and saves generated reports.
 
 **Program.cs**
+
 Acts as the application's entry point and coordinates the services.
 
 **orders.json**
+
 Contains the sample input orders.
 
 **Reports**
+
 Stores the generated sales report.
 
 **OrderProcessingEngine.Tests**
+
 Contains automated unit tests.
 
 ## 5. Pricing Rules and Assumptions
@@ -67,6 +74,7 @@ The assignment brief requires different pricing rules but does not specify exact
 The application validates orders before processing them.
 
 It checks for:
+
 - Missing order IDs.
 - Missing customer names or customer types.
 - Missing order dates.
@@ -85,21 +93,22 @@ The application also handles missing input files, invalid JSON, and file access 
 LINQ is used to analyse the processed orders.
 
 The generated report includes:
+
 - Total number of orders processed.
 - Total sales.
 - Top five customers based on total spending.
 - Sales grouped by day.
 - Processing errors.
 
-The generated report is saved as:
+The generated report is saved at:
 
-`Reports/sales-report.json`
+`OrderProcessingEngine/Reports/sales-report.json`
 
 ## 8. How to Run the Application
 
 ### Requirements
 
-- .NET 10 SDK
+- .NET 10 SDK.
 - Visual Studio or a compatible .NET development environment.
 
 ### Run
@@ -120,11 +129,13 @@ Run the following command from the solution directory:
 dotnet test
 ```
 
-The automated tests cover:
+The five automated tests cover:
+
 - Premium and bulk discount calculations.
 - Invalid order quantities.
 - Null input handling.
 - Customer and daily sales report grouping.
+- Negative unit price validation.
 
 ## 10. Sample Processing Results
 
@@ -132,18 +143,29 @@ The sample input contains four orders from three customers.
 
 The generated report produced:
 
-- Orders processed: 4
-- Total sales: 1309.75
-- Top customer: David Smith
-- Processing errors: 0
+- Orders processed: 4.
+- Total sales: 1309.75.
+- Top customer: David Smith.
+- Processing errors: 0.
 
-## 11. Known Limitations
+## 11. Git Workflow
+
+Git was used for version control and to manage the project changes.
+
+The repository contains the following branches:
+
+- `main` – the main project branch.
+- `feature/order-processing` – used for an additional order validation test.
+
+The feature branch was merged into `main`, and both branches were pushed to GitHub.
+
+## 12. Known Limitations
 
 - The discount percentages are implementation assumptions because exact rates were not provided in the assignment brief.
 - The application uses a local JSON file rather than a database.
 - The application generates a JSON report and does not currently provide a graphical user interface.
 - The application reports the top five customers, or fewer when fewer than five customers have valid orders.
 
-## 12. Conclusion
+## 13. Conclusion
 
 The Order Processing Engine demonstrates file handling, object-oriented programming, data validation, exception handling, LINQ queries, automated testing, and separation of responsibilities through services and models.
