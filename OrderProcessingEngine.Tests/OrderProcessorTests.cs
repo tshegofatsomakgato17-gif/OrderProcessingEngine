@@ -115,4 +115,32 @@ public class OrderProcessorTests
         Assert.Equal(2, report.SalesPerDay.Count);
         Assert.Equal(150m, report.SalesPerDay[0].TotalSales);
     }
+    [Fact]
+    public void ProcessOrders_SkipsOrderWithNegativeUnitPrice()
+    {
+        var orders = new List<OrderInput?>
+    {
+        new()
+        {
+            OrderId = "ORD-3",
+            CustomerName = "Lebo",
+            CustomerType = "Standard",
+            OrderDate = DateTime.Today,
+            Items =
+            [
+                new OrderItemInput
+                {
+                    ProductName = "Calculator",
+                    Quantity = 1,
+                    UnitPrice = -50m
+                }
+            ]
+        }
+    };
+
+        var result = _processor.ProcessOrders(orders);
+
+        Assert.Empty(result.Orders);
+        Assert.Single(result.Errors);
+    }
 }
